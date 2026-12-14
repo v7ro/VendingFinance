@@ -4,4 +4,7 @@
          to allow setting breakpoints, to provide hot reload, etc.
     -->
     <uses-permission android:name="android.permission.INTERNET"/>
+    <!-- Только для разработки: обычный HTTP к локальному backend.
+         В release-сборке этого флага нет — только HTTPS (NFR-09). -->
+    <application android:usesCleartextTraffic="true"/>
 </manifest>

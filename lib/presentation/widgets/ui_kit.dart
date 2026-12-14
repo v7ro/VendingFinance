@@ -3,7 +3,7 @@ import 'dart:ui' show ImageFilter;
 
 import 'package:flutter/material.dart';
 
-import '../utils/app_font.dart';
+import '../../core/app_font.dart';
 
 /// Полупрозрачная «стеклянная» карточка (frosted glass).
 class GlassCard extends StatelessWidget {
@@ -272,6 +272,12 @@ class CategoryIcon {
     }
     if (c.contains('транспорт') || c.contains('доставк')) {
       return Icons.local_shipping_rounded;
+    }
+    if (c.contains('закупк') || c.contains('товар')) {
+      return Icons.shopping_basket_rounded;
+    }
+    if (c.contains('фискал') || c.contains('касс')) {
+      return Icons.point_of_sale_rounded;
     }
     if (c.contains('электр') || c.contains('коммунал')) {
       return Icons.bolt_rounded;

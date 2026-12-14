@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 /// Хелпер для текстов в едином стиле приложения.
-/// Семейство берётся из pubspec.yaml (локальный шрифт пользователя).
+/// Семейство берётся из pubspec.yaml (локальный шрифт).
 const String kAppFontFamily = 'AA Logotyper Stensil';
 
 TextStyle appFont({

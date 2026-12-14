@@ -1,7 +1,7 @@
 name: coffee_finance
 description: Учет финансов ИП с сетью кофейных вендинговых аппаратов.
 publish_to: 'none'
-version: 0.1.0
+version: 0.2.0
 
 environment:
   sdk: ^3.9.0
@@ -9,7 +9,22 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_riverpod: ^2.6.1
   intl: ^0.20.0
+  path: ^1.9.0
+  path_provider: ^2.1.5
+  sqflite_sqlcipher: ^3.1.0+1
+  flutter_secure_storage: ^9.2.2
+  crypto: ^3.0.6
+  local_auth: ^2.3.0
+  dio: ^5.7.0
+  webview_flutter: ^4.10.0
+  pdf: ^3.11.1
+  excel: ^4.0.6
+  share_plus: ^10.1.2
+  file_picker: ^8.1.6
 
 dev_dependencies:
   flutter_test:
@@ -21,6 +36,8 @@ flutter:
 
   assets:
     - assets/images/
+    - assets/fonts/Roboto-Regular.ttf
+    - assets/fonts/Roboto-Bold.ttf
 
   fonts:
     - family: AA Logotyper Stensil

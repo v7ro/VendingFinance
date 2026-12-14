@@ -1,5 +1,6 @@
 package com.example.coffee_finance
 
-import io.flutter.embedding.android.FlutterActivity
+import io.flutter.embedding.android.FlutterFragmentActivity
 
-class MainActivity : FlutterActivity()
+// FlutterFragmentActivity нужна пакету local_auth (биометрия).
+class MainActivity : FlutterFragmentActivity()
